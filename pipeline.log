@@ -12074,3 +12074,54 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
     raise KeyError(key)
 KeyError: 'vader_label'
+2026-11-29 19:02:18,370 [INFO] ============================================================
+2026-11-29 19:02:18,370 [INFO] AI in Law Sentiment Pipeline — starting
+2026-11-29 19:02:18,370 [INFO] ============================================================
+2026-11-29 19:02:18,529 [INFO] === Starting daily collection for 2026-11-29 (LOOKBACK_DAYS=2) ===
+2026-11-29 19:02:18,529 [INFO] RSS: Ars Technica Policy
+2026-11-29 19:02:19,173 [INFO] RSS: The Verge AI
+2026-11-29 19:02:19,745 [INFO] RSS: MIT Tech Review
+2026-11-29 19:02:20,351 [INFO] RSS: TechCrunch
+2026-11-29 19:02:20,931 [INFO] RSS: Wired AI
+2026-11-29 19:02:21,105 [WARNING]   feed parse issue: <unknown>:2:0: not well-formed (invalid token)
+2026-11-29 19:02:21,605 [INFO] RSS: LawFare
+2026-11-29 19:02:21,821 [WARNING]   feed parse issue: <unknown>:2:1326: not well-formed (invalid token)
+2026-11-29 19:02:22,321 [INFO] RSS: Future of Life
+2026-11-29 19:02:23,483 [INFO] RSS: EFF DeepLinks
+2026-11-29 19:02:24,941 [INFO] RSS: Brookings TechTank
+2026-11-29 19:02:25,841 [WARNING]   feed parse issue: <unknown>:21:157: not well-formed (invalid token)
+2026-11-29 19:02:26,342 [INFO] RSS: Stanford HAI
+2026-11-29 19:02:26,565 [WARNING]   feed parse issue: <unknown>:2:4543: not well-formed (invalid token)
+2026-11-29 19:02:27,066 [INFO] RSS: AlgorithmWatch
+2026-11-29 19:02:28,530 [INFO] RSS: Ars Technica Tech Policy
+2026-11-29 19:02:29,080 [INFO] RSS: kept 0 | skipped 142 (too old) | 0 (no date) | 18 (off-topic)
+2026-11-29 19:02:29,080 [INFO] arXiv: querying 'AI regulation'
+2026-11-29 19:02:30,568 [INFO] arXiv: querying 'artificial intelligence law'
+2026-11-29 19:02:31,805 [INFO] arXiv: querying 'AI governance'
+2026-11-29 19:02:33,238 [INFO] arXiv: querying 'algorithmic accountability'
+2026-11-29 19:02:34,763 [INFO] arXiv: querying 'large language model policy'
+2026-11-29 19:02:36,059 [INFO] arXiv: kept 0 | 93 (too old) | 0 (off-topic)
+2026-11-29 19:02:36,059 [INFO] Reddit credentials not set — skipping Reddit cleanly.
+2026-11-29 19:02:36,059 [INFO] Regulations.gov: querying 'artificial intelligence' (from 2026-11-27)
+2026-11-29 19:02:36,458 [WARNING] Regulations.gov auth failed (403). Set REGULATIONS_API_KEY env var. Skipping.
+2026-11-29 19:02:36,459 [INFO] Total unique items collected: 0
+2026-11-29 19:02:36,459 [INFO] Saved raw data → data/raw/2026-11-29.json
+2026-11-29 19:02:36,459 [WARNING] No items collected today. Continuing to generate an empty-state report so README + trend plots stay current.
+2026-11-29 19:02:38,557 [INFO] Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+2026-11-29 19:02:38,581 [INFO] generated new fontManager
+2026-11-29 19:02:39,089 [ERROR] Reporting step failed: 'vader_label'
+Traceback (most recent call last):
+  File "/home/runner/work/AI-Law-Sentiment/AI-Law-Sentiment/main.py", line 64, in run
+    report_path = generate_report(enriched, history_df)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/AI-Law-Sentiment/AI-Law-Sentiment/report.py", line 811, in generate_report
+    plot_sentiment_distribution(df, plots_dir, today)
+  File "/home/runner/work/AI-Law-Sentiment/AI-Law-Sentiment/report.py", line 119, in plot_sentiment_distribution
+    counts = df["vader_label"].value_counts()
+             ~~^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/core/indexes/range.py", line 549, in get_loc
+    raise KeyError(key)
+KeyError: 'vader_label'
