@@ -12353,3 +12353,60 @@ KeyError: 'vader_label'
 2026-12-04 19:39:00,847 [INFO]   Avg compound   : +0.3470
 2026-12-04 19:39:00,847 [INFO]   Report saved   : reports/2026-12-04_report.md
 2026-12-04 19:39:00,847 [INFO] ============================================================
+2026-12-05 19:08:35,941 [INFO] ============================================================
+2026-12-05 19:08:35,942 [INFO] AI in Law Sentiment Pipeline — starting
+2026-12-05 19:08:35,942 [INFO] ============================================================
+2026-12-05 19:08:36,516 [INFO] === Starting daily collection for 2026-12-05 (LOOKBACK_DAYS=2) ===
+2026-12-05 19:08:36,516 [INFO] RSS: Ars Technica Policy
+2026-12-05 19:08:37,094 [INFO] RSS: The Verge AI
+2026-12-05 19:08:37,651 [INFO] RSS: MIT Tech Review
+2026-12-05 19:08:38,235 [INFO] RSS: TechCrunch
+2026-12-05 19:08:38,782 [INFO] RSS: Wired AI
+2026-12-05 19:08:39,012 [WARNING]   feed parse issue: <unknown>:2:0: not well-formed (invalid token)
+2026-12-05 19:08:39,512 [INFO] RSS: LawFare
+2026-12-05 19:08:39,600 [WARNING]   feed parse issue: <unknown>:2:1326: not well-formed (invalid token)
+2026-12-05 19:08:40,100 [INFO] RSS: Future of Life
+2026-12-05 19:08:41,156 [INFO] RSS: EFF DeepLinks
+2026-12-05 19:08:41,913 [INFO] RSS: Brookings TechTank
+2026-12-05 19:08:42,814 [WARNING]   feed parse issue: <unknown>:21:157: not well-formed (invalid token)
+2026-12-05 19:08:43,314 [INFO] RSS: Stanford HAI
+2026-12-05 19:08:43,397 [WARNING]   feed parse issue: <unknown>:2:4636: not well-formed (invalid token)
+2026-12-05 19:08:43,897 [INFO] RSS: AlgorithmWatch
+2026-12-05 19:08:45,432 [INFO] RSS: Ars Technica Tech Policy
+2026-12-05 19:08:46,010 [INFO] RSS: kept 7 | skipped 110 (too old) | 0 (no date) | 43 (off-topic)
+2026-12-05 19:08:46,010 [INFO] arXiv: querying 'AI regulation'
+2026-12-05 19:08:47,478 [INFO] arXiv: querying 'artificial intelligence law'
+2026-12-05 19:08:48,796 [INFO] arXiv: querying 'AI governance'
+2026-12-05 19:08:50,240 [INFO] arXiv: querying 'algorithmic accountability'
+2026-12-05 19:08:51,660 [INFO] arXiv: querying 'large language model policy'
+2026-12-05 19:08:52,996 [INFO] arXiv: kept 2 | 91 (too old) | 0 (off-topic)
+2026-12-05 19:08:52,997 [INFO] Reddit credentials not set — skipping Reddit cleanly.
+2026-12-05 19:08:52,997 [INFO] Regulations.gov: querying 'artificial intelligence' (from 2026-12-03)
+2026-12-05 19:08:53,085 [WARNING] Regulations.gov auth failed (403). Set REGULATIONS_API_KEY env var. Skipping.
+2026-12-05 19:08:53,086 [INFO] Total unique items collected: 9
+2026-12-05 19:08:53,086 [INFO] Saved raw data → data/raw/2026-12-05.json
+2026-12-05 19:08:55,181 [INFO] Analyzing 9 items...
+2026-12-05 19:08:55,195 [INFO] Analysis complete.
+2026-12-05 19:08:55,199 [INFO] Saved analyzed data → data/processed/2026-12-05_analyzed.json
+2026-12-05 19:08:55,199 [INFO] Saved analyzed data → data/processed/2026-12-05_analyzed.csv
+2026-12-05 19:08:57,152 [INFO] Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+2026-12-05 19:08:57,585 [INFO] generated new fontManager
+2026-12-05 19:08:58,045 [INFO] Saved → reports/plots/2026-12-05_sentiment_dist.png
+2026-12-05 19:08:58,150 [INFO] Saved → reports/plots/2026-12-05_topic_breakdown.png
+2026-12-05 19:08:58,223 [INFO] Saved → reports/plots/2026-12-05_source_sentiment.png
+2026-12-05 19:08:58,270 [INFO] Saved → reports/plots/2026-12-05_stance.png
+2026-12-05 19:08:58,844 [INFO] Saved → reports/plots/2026-12-05_wordcloud.png
+2026-12-05 19:08:58,988 [INFO] Saved → reports/plots/2026-12-05_timeline.png
+2026-12-05 19:08:59,141 [INFO] Saved → reports/plots/2026-12-05_topics_over_time.png
+2026-12-05 19:08:59,263 [INFO] Saved → reports/plots/2026-12-05_stance_over_time.png
+2026-12-05 19:08:59,267 [INFO] Report saved → reports/2026-12-05_report.md
+2026-12-05 19:08:59,272 [INFO] README updated → README.md
+2026-12-05 19:08:59,273 [INFO] ============================================================
+2026-12-05 19:08:59,273 [INFO] Pipeline complete.
+2026-12-05 19:08:59,273 [INFO]   Items analyzed : 9
+2026-12-05 19:08:59,273 [INFO]   Positive       : 5
+2026-12-05 19:08:59,273 [INFO]   Neutral        : 1
+2026-12-05 19:08:59,273 [INFO]   Negative       : 3
+2026-12-05 19:08:59,273 [INFO]   Avg compound   : +0.3377
+2026-12-05 19:08:59,273 [INFO]   Report saved   : reports/2026-12-05_report.md
+2026-12-05 19:08:59,273 [INFO] ============================================================
