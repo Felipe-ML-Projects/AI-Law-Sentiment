@@ -8,22 +8,22 @@
 
 | Metric | Value |
 |--------|-------|
-| Total items analyzed | 1,534 |
-| Days with data       | 178 |
-| Historical avg. VADER score | +0.1944 |
+| Total items analyzed | 1,538 |
+| Days with data       | 179 |
+| Historical avg. VADER score | +0.1949 |
 | Latest daily report  | [View report](reports/2026-12-08_report.md) |
 
 ## Trends Over Time
 
 | Window | Items | Avg. sentiment |
 |--------|-------|----------------|
-| Last 7 days  | 41  | +0.103  |
-| Last 30 days | 144 | -0.015 |
-| All-time     | 1140 | +0.096 |
+| Last 7 days  | 45  | +0.131  |
+| Last 30 days | 148 | -0.004 |
+| All-time     | 1144 | +0.098 |
 
-**Most-discussed regulatory topics (last 30 days):** **Privacy** (40), **Transparency** (24), **Us Legislation** (23), **National Security** (19), **Copyright Ip** (10)
+**Most-discussed regulatory topics (last 30 days):** **Privacy** (40), **Us Legislation** (27), **Transparency** (24), **National Security** (19), **Copyright Ip** (12)
 
-**Stance distribution (last 30 days):** Pro **33%** · Neutral **67%** · Anti **0%**
+**Stance distribution (last 30 days):** Pro **32%** · Neutral **68%** · Anti **0%**
 
 ![Sentiment Timeline](reports/plots/2026-12-08_timeline.png)
 ![Topics Over Time](reports/plots/2026-12-08_topics_over_time.png)
@@ -88,4 +88,4 @@ Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 Code: [MIT](LICENSE)
 
 ---
-_Updated automatically on 2026-12-08 00:22 UTC by GitHub Actions._
+_Updated automatically on 2026-12-08 22:15 UTC by GitHub Actions._
