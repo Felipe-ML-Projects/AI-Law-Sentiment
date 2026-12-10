@@ -1,0 +1,98 @@
+[
+  {
+    "id": "19849e0f9b3d",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "text": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "date": "2026-12-09T12:00:00+00:00",
+    "pub_date": "2026-12-09",
+    "fetched": "2026-12-10T01:19:53.030625+00:00",
+    "vader_compound": 0.7269,
+    "vader_label": "positive",
+    "vader_pos": 0.107,
+    "vader_neg": 0.028,
+    "vader_neu": 0.865,
+    "topics": [],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "da747770fa09",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "text": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "date": "2026-12-08T21:31:00+00:00",
+    "pub_date": "2026-12-08",
+    "fetched": "2026-12-10T01:19:53.030663+00:00",
+    "vader_compound": 0.5719,
+    "vader_label": "positive",
+    "vader_pos": 0.137,
+    "vader_neg": 0.06,
+    "vader_neu": 0.803,
+    "topics": [],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "24af69f8e8e7",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "text": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, [&#8230;]",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "date": "2026-12-08T19:40:46+00:00",
+    "pub_date": "2026-12-08",
+    "fetched": "2026-12-10T01:19:53.030681+00:00",
+    "vader_compound": 0.7906,
+    "vader_label": "positive",
+    "vader_pos": 0.138,
+    "vader_neg": 0.042,
+    "vader_neu": 0.82,
+    "topics": [
+      "us_legislation"
+    ],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "e0a6fad852f6",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "text": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "date": "2026-12-08T18:21:20+00:00",
+    "pub_date": "2026-12-08",
+    "fetched": "2026-12-10T01:19:53.030725+00:00",
+    "vader_compound": -0.4939,
+    "vader_label": "negative",
+    "vader_pos": 0.049,
+    "vader_neg": 0.09,
+    "vader_neu": 0.861,
+    "topics": [
+      "us_legislation"
+    ],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "86a4cf18d7ca",
+    "source": "EFF DeepLinks",
+    "type": "news",
+    "title": "EFF and 11 Civil Society Groups Urge Government to Protect Transparency as UK Launches “British FBI”",
+    "text": "<div class=\"field field--name-body field--type-text-with-summary field--label-hidden\"><div class=\"field__items\"><div class=\"field__item even\"><p><span>EFF and 11 other civil society groups have </span><a href=\"https://www.eff.org/files/2026/12/08/letter_nationalpoliceservice_foitransparency_20.11.26.pdf\"><span>written</span></a><span> to the UK Home Secretary Shabana Mahmood warning that the government’s planned National Police Service (NPS)—billed as the centerpiece of a </span><a href=\"https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups\"><span>major policing overhaul</span></a><span> and previously </span><a href=\"https://www.theguardian.com/uk-news/2026/jan/24/home-office-to-launch-british-fbi-to-deal-with-serious-uk-wide\"><span>dubbed</span></a><span> the “British FBI”—could be left outside the Freedom of Information Act 2000 (FOIA). We urged the Home Secretary to make an immediate public commitment to ensure this does not happen.</span></p>\n<p><span>The new NPS will have important functions that will significantly impact policing across the UK. This includes setting standards, overseeing the expansion of AI in policing, and responsibility for investigating serious crime. To hold this powerful new policing body to account, the public, the press, and civil society groups must have the power to access its records under FOIA.</span></p>\n<p><span>Among the agencies being rolled into the new NPS is the National Crime Agency (NCA), which is the agency responsible for organized and serious crime in the UK. As it stands, the NCA is currently exempt from freedom of information requests through its designation as a ‘security body’ under section 23(3) of the FOIA, which is a secretive status that otherwise applies to bodies like the UK Special Forces and the Secret Intelligence Service. We’re concerned that this section 23(3) designation and associated FOIA exemption would be transferred to the NPS—expanding policing without the appropriate accountability mechanisms.</span></p>\n<p><span>Maintaining trust between the public and the police requires transparency. Losing FOIA as a tool to hold the NPS accountable would be a major loss for democracy in the UK.</span></p>\n<p><span>The </span><a href=\"https://www.eff.org/files/2026/12/08/letter_nationalpoliceservice_foitransparency_20.11.26.pdf\"><span>letter</span></a><span> concludes: “it is important that scrutiny and accountability are not limited to the self-governed publication schemes of the National Police Service and PoliceAI, but rather </span><span>that they are subject to the legal duties of the FOIA and the associated independent </span><span>regulatory and judicial mechanisms that underpin said duties.”</span></p>\n<p><span>Read the letter in full </span><a href=\"https://www.eff.org/files/2026/12/08/letter_nationalpoliceservice_foitransparency_20.11.26.pdf\"><span>here</span></a><span>. </span></p>\n\n</div></div></div>",
+    "url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches",
+    "date": "2026-12-09T16:36:19+00:00",
+    "pub_date": "2026-12-09",
+    "fetched": "2026-12-10T01:19:57.468369+00:00",
+    "vader_compound": 0.8724,
+    "vader_label": "positive",
+    "vader_pos": 0.082,
+    "vader_neg": 0.04,
+    "vader_neu": 0.877,
+    "topics": [
+      "transparency"
+    ],
+    "stance": "pro-regulation"
+  }
+]
