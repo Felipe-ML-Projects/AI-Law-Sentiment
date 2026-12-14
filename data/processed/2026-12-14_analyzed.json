@@ -1,0 +1,38 @@
+[
+  {
+    "id": "aed9de7eb9d1",
+    "source": "TechCrunch",
+    "type": "news",
+    "title": "Claude users’ biggest request is AI safety",
+    "text": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "date": "2026-12-13T19:33:17+00:00",
+    "pub_date": "2026-12-13",
+    "fetched": "2026-12-14T02:22:25.435448+00:00",
+    "vader_compound": 0.3612,
+    "vader_label": "positive",
+    "vader_pos": 0.129,
+    "vader_neg": 0.05,
+    "vader_neu": 0.82,
+    "topics": [],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "63ba25e1d0dd",
+    "source": "TechCrunch",
+    "type": "news",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "text": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "date": "2026-12-12T18:00:00+00:00",
+    "pub_date": "2026-12-12",
+    "fetched": "2026-12-14T02:22:25.435702+00:00",
+    "vader_compound": 0.7845,
+    "vader_label": "positive",
+    "vader_pos": 0.237,
+    "vader_neg": 0.09,
+    "vader_neu": 0.673,
+    "topics": [],
+    "stance": "neutral/mixed"
+  }
+]
