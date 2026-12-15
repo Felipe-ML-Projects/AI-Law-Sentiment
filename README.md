@@ -4,30 +4,30 @@
 > Data collected from news outlets, arXiv, Reddit, and regulatory sources.
 > Updated every day via GitHub Actions.
 
-## Latest snapshot — 2026-12-14
+## Latest snapshot — 2026-12-15
 
 | Metric | Value |
 |--------|-------|
-| Total items analyzed | 1,556 |
-| Days with data       | 184 |
+| Total items analyzed | 1,570 |
+| Days with data       | 185 |
 | Historical avg. VADER score | +0.1965 |
-| Latest daily report  | [View report](reports/2026-12-14_report.md) |
+| Latest daily report  | [View report](reports/2026-12-15_report.md) |
 
 ## Trends Over Time
 
 | Window | Items | Avg. sentiment |
 |--------|-------|----------------|
-| Last 7 days  | 28  | +0.162  |
-| Last 30 days | 135 | -0.018 |
-| All-time     | 1162 | +0.101 |
+| Last 7 days  | 41  | +0.196  |
+| Last 30 days | 147 | -0.010 |
+| All-time     | 1176 | +0.102 |
 
-**Most-discussed regulatory topics (last 30 days):** **Privacy** (34), **Us Legislation** (27), **Transparency** (23), **National Security** (19), **Copyright Ip** (11)
+**Most-discussed regulatory topics (last 30 days):** **Privacy** (38), **Us Legislation** (29), **Transparency** (23), **National Security** (19), **Copyright Ip** (15)
 
-**Stance distribution (last 30 days):** Pro **34%** · Neutral **66%** · Anti **0%**
+**Stance distribution (last 30 days):** Pro **33%** · Neutral **67%** · Anti **0%**
 
-![Sentiment Timeline](reports/plots/2026-12-14_timeline.png)
-![Topics Over Time](reports/plots/2026-12-14_topics_over_time.png)
-![Stance Over Time](reports/plots/2026-12-14_stance_over_time.png)
+![Sentiment Timeline](reports/plots/2026-12-15_timeline.png)
+![Topics Over Time](reports/plots/2026-12-15_topics_over_time.png)
+![Stance Over Time](reports/plots/2026-12-15_stance_over_time.png)
 
 ## Why this project?
 
@@ -88,4 +88,4 @@ Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 Code: [MIT](LICENSE)
 
 ---
-_Updated automatically on 2026-12-14 02:25 UTC by GitHub Actions._
+_Updated automatically on 2026-12-15 08:20 UTC by GitHub Actions._
