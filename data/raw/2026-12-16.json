@@ -1,5 +1,27 @@
 [
   {
+    "id": "392f9472171d",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "text": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "date": "2026-12-16T18:20:59+00:00",
+    "pub_date": "2026-12-16",
+    "fetched": "2026-12-16T20:11:07.823193+00:00"
+  },
+  {
+    "id": "8a06617f51dc",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "text": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "date": "2026-12-16T13:13:06+00:00",
+    "pub_date": "2026-12-16",
+    "fetched": "2026-12-16T20:11:07.823347+00:00"
+  },
+  {
     "id": "d83494b1d096",
     "source": "The Verge AI",
     "type": "news",
@@ -8,7 +30,18 @@
     "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
     "date": "2026-12-15T19:00:00+00:00",
     "pub_date": "2026-12-15",
-    "fetched": "2026-12-16T04:58:03.487535+00:00"
+    "fetched": "2026-12-16T20:11:07.823540+00:00"
+  },
+  {
+    "id": "20aa60753903",
+    "source": "TechCrunch",
+    "type": "news",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "text": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "date": "2026-12-16T17:39:53+00:00",
+    "pub_date": "2026-12-16",
+    "fetched": "2026-12-16T20:11:09.086446+00:00"
   },
   {
     "id": "b27a0f624996",
@@ -19,18 +52,7 @@
     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
     "date": "2026-12-15T23:35:00+00:00",
     "pub_date": "2026-12-15",
-    "fetched": "2026-12-16T04:58:04.685988+00:00"
-  },
-  {
-    "id": "d24043ffd4e3",
-    "source": "TechCrunch",
-    "type": "news",
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "text": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "date": "2026-12-15T15:11:14+00:00",
-    "pub_date": "2026-12-15",
-    "fetched": "2026-12-16T04:58:04.686152+00:00"
+    "fetched": "2026-12-16T20:11:09.086695+00:00"
   },
   {
     "id": "6f1fac82babd",
@@ -41,7 +63,7 @@
     "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
     "date": "2026-12-14T17:00:31+00:00",
     "pub_date": "2026-12-14",
-    "fetched": "2026-12-16T04:58:07.770031+00:00"
+    "fetched": "2026-12-16T20:11:12.312844+00:00"
   },
   {
     "id": "aec0c838d425",
@@ -52,7 +74,18 @@
     "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
     "date": "2026-12-14T17:00:00+00:00",
     "pub_date": "2026-12-14",
-    "fetched": "2026-12-16T04:58:07.770434+00:00"
+    "fetched": "2026-12-16T20:11:12.313350+00:00"
+  },
+  {
+    "id": "5e39dcf1fb05",
+    "source": "Ars Technica Tech Policy",
+    "type": "news",
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "text": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "date": "2026-12-16T17:49:10+00:00",
+    "pub_date": "2026-12-16",
+    "fetched": "2026-12-16T20:11:16.729419+00:00"
   },
   {
     "id": "ff98a2824ac8",
@@ -63,7 +96,7 @@
     "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
     "date": "2026-12-14T12:00:59+00:00",
     "pub_date": "2026-12-14",
-    "fetched": "2026-12-16T04:58:11.430915+00:00"
+    "fetched": "2026-12-16T20:11:16.729504+00:00"
   },
   {
     "id": "92d74cf968bc",
@@ -74,7 +107,7 @@
     "url": "https://arxiv.org/abs/2612.24531v1",
     "date": "2026-12-15T14:14:13+00:00",
     "pub_date": "2026-12-15",
-    "fetched": "2026-12-16T04:58:15.105929+00:00"
+    "fetched": "2026-12-16T20:11:39.985819+00:00"
   },
   {
     "id": "05a35cebc2af",
@@ -85,7 +118,7 @@
     "url": "https://arxiv.org/abs/2612.24509v1",
     "date": "2026-12-15T13:58:48+00:00",
     "pub_date": "2026-12-15",
-    "fetched": "2026-12-16T04:58:15.105994+00:00"
+    "fetched": "2026-12-16T20:11:39.985889+00:00"
   },
   {
     "id": "f24a56047044",
@@ -96,7 +129,7 @@
     "url": "https://arxiv.org/abs/2612.24037v1",
     "date": "2026-12-15T08:57:38+00:00",
     "pub_date": "2026-12-15",
-    "fetched": "2026-12-16T04:58:15.106007+00:00"
+    "fetched": "2026-12-16T20:11:39.985907+00:00"
   },
   {
     "id": "4f0e161bf3ac",
@@ -107,7 +140,7 @@
     "url": "https://arxiv.org/abs/2612.23553v1",
     "date": "2026-12-15T01:43:13+00:00",
     "pub_date": "2026-12-15",
-    "fetched": "2026-12-16T04:58:15.106018+00:00"
+    "fetched": "2026-12-16T20:11:39.985921+00:00"
   },
   {
     "id": "3282e054b0bd",
@@ -118,6 +151,6 @@
     "url": "https://arxiv.org/abs/2612.21973v1",
     "date": "2026-12-14T10:58:20+00:00",
     "pub_date": "2026-12-14",
-    "fetched": "2026-12-16T04:58:15.106036+00:00"
+    "fetched": "2026-12-16T20:11:39.985943+00:00"
   }
 ]
