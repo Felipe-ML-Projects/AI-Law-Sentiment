@@ -4,30 +4,30 @@
 > Data collected from news outlets, arXiv, Reddit, and regulatory sources.
 > Updated every day via GitHub Actions.
 
-## Latest snapshot — 2026-12-17
+## Latest snapshot — 2026-12-18
 
 | Metric | Value |
 |--------|-------|
 | Total items analyzed | 1,604 |
-| Days with data       | 188 |
-| Historical avg. VADER score | +0.1933 |
-| Latest daily report  | [View report](reports/2026-12-17_report.md) |
+| Days with data       | 189 |
+| Historical avg. VADER score | +0.1940 |
+| Latest daily report  | [View report](reports/2026-12-18_report.md) |
 
 ## Trends Over Time
 
 | Window | Items | Avg. sentiment |
 |--------|-------|----------------|
-| Last 7 days  | 64  | +0.081  |
-| Last 30 days | 164 | +0.002 |
-| All-time     | 1210 | +0.101 |
+| Last 7 days  | 57  | +0.097  |
+| Last 30 days | 159 | +0.030 |
+| All-time     | 1210 | +0.102 |
 
-**Most-discussed regulatory topics (last 30 days):** **Privacy** (38), **Us Legislation** (31), **Transparency** (31), **National Security** (19), **Copyright Ip** (15)
+**Most-discussed regulatory topics (last 30 days):** **Us Legislation** (37), **Privacy** (37), **Transparency** (30), **National Security** (19), **Copyright Ip** (12)
 
-**Stance distribution (last 30 days):** Pro **32%** · Neutral **68%** · Anti **0%**
+**Stance distribution (last 30 days):** Pro **35%** · Neutral **65%** · Anti **0%**
 
-![Sentiment Timeline](reports/plots/2026-12-17_timeline.png)
-![Topics Over Time](reports/plots/2026-12-17_topics_over_time.png)
-![Stance Over Time](reports/plots/2026-12-17_stance_over_time.png)
+![Sentiment Timeline](reports/plots/2026-12-18_timeline.png)
+![Topics Over Time](reports/plots/2026-12-18_topics_over_time.png)
+![Stance Over Time](reports/plots/2026-12-18_stance_over_time.png)
 
 ## Why this project?
 
@@ -88,4 +88,4 @@ Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 Code: [MIT](LICENSE)
 
 ---
-_Updated automatically on 2026-12-17 17:07 UTC by GitHub Actions._
+_Updated automatically on 2026-12-18 16:39 UTC by GitHub Actions._

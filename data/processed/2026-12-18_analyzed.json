@@ -1,0 +1,140 @@
+[
+  {
+    "id": "9a38f7538f22",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "text": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "date": "2026-12-18T02:01:55+00:00",
+    "pub_date": "2026-12-18",
+    "fetched": "2026-12-18T16:39:32.563605+00:00",
+    "vader_compound": 0.4215,
+    "vader_label": "positive",
+    "vader_pos": 0.039,
+    "vader_neg": 0.0,
+    "vader_neu": 0.961,
+    "topics": [
+      "us_legislation"
+    ],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "ccd0b6d1a3fc",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "text": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "date": "2026-12-17T13:30:00+00:00",
+    "pub_date": "2026-12-17",
+    "fetched": "2026-12-18T16:39:32.563804+00:00",
+    "vader_compound": 0.2481,
+    "vader_label": "positive",
+    "vader_pos": 0.094,
+    "vader_neg": 0.081,
+    "vader_neu": 0.826,
+    "topics": [],
+    "stance": "pro-regulation"
+  },
+  {
+    "id": "392f9472171d",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "text": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "date": "2026-12-16T18:20:59+00:00",
+    "pub_date": "2026-12-16",
+    "fetched": "2026-12-18T16:39:32.563860+00:00",
+    "vader_compound": 0.2263,
+    "vader_label": "positive",
+    "vader_pos": 0.027,
+    "vader_neg": 0.0,
+    "vader_neu": 0.973,
+    "topics": [
+      "us_legislation"
+    ],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "f1164db38a17",
+    "source": "MIT Tech Review",
+    "type": "news",
+    "title": "Why is the world so worried about China’s control of rare earths?",
+    "text": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "date": "2026-12-17T11:00:00+00:00",
+    "pub_date": "2026-12-17",
+    "fetched": "2026-12-18T16:39:33.212802+00:00",
+    "vader_compound": 0.1714,
+    "vader_label": "positive",
+    "vader_pos": 0.109,
+    "vader_neg": 0.088,
+    "vader_neu": 0.803,
+    "topics": [],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "63750f918dc2",
+    "source": "EFF DeepLinks",
+    "type": "news",
+    "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+    "text": "<div class=\"field field--name-body field--type-text-with-summary field--label-hidden\"><div class=\"field__items\"><div class=\"field__item even\"><p><span>Google </span><a href=\"https://blog.google/products-and-platforms/products/education/ai-products-controls/\"><span>announced</span></a><span> that as part of an </span><a href=\"https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/\"><span>FTC settlement</span></a><span>, it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar </span><a href=\"https://www.eff.org/deeplinks/2025/02/how-do-you-solve-problem-google-search-courts-must-enable-competition-while\"><span>monopolist</span></a><span> Google must go further to ensure all users have control over AI tools.</span><span> </span></p>\n<p><span>EFF has </span><a href=\"https://www.eff.org/deeplinks/2026/11/google-forcing-ai-students-bs\"><span>been</span></a> <a href=\"https://www.eff.org/deeplinks/2026/11/google-forcing-ai-students-bs\"><span>clear</span></a><span>: Google tying AI Overviews to search—pushing this often-unwanted feature on its </span><a href=\"https://www.businessofapps.com/data/google-statistics/\"><span>billions</span></a><span> of users without an off-switch—is </span><a href=\"https://www.eff.org/deeplinks/2026/11/google-summaries-arent-about-ai-theyre-about-lock\"><span>clumsy self-preferencing</span></a><span> from a </span><a href=\"https://www.eff.org/deeplinks/2025/02/how-do-you-solve-problem-google-search-courts-must-enable-competition-while\"><span>monopolist</span></a><span>. AI Overviews are part of the search engine’s </span><a href=\"https://www.eff.org/deeplinks/2023/04/platforms-decay-lets-put-users-first\"><span>long trail of enshittification</span></a><span> by implementing features which discourage people from leaving the site where they can be surveilled and advertised to. With a topic as sensitive as </span><a href=\"https://www.eff.org/deeplinks/2026/11/google-forcing-ai-students-bs\"><span>AI in schools</span></a><span>, you and your community should decide how to access knowledge online. That is why </span><a href=\"https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews\"><span>EFF recently launched Just The Links</span></a><span>, a new extension that puts you back in control of search with a way to turn off AI overviews.</span><span> </span></p>\n<p><span>In a </span><a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law\"><span>recent FTC settlement</span></a><span>, the commission agreed, saying Google “deceptively and unfairly” integrated Gemini chatbot features into search without the ability to turn it off. As such, </span><a href=\"https://blog.google/products-and-platforms/products/education/ai-products-controls/\"><span>Google agreed</span></a><span> to give schools control over AI in search.</span><span> </span></p>\n<p><span>But everyone, not just schools, deserves control over how they engage with AI. Tools like EFF’s </span><a href=\"https://www.eff.org/pages/just-links\"><span>Just the Links </span></a><span>may help people in the know, but it would be better for Google to make this off switch built-in for everyone. </span><span> </span></p>\n<p><span>Here’s how Google should do it.</span><span> </span><span> </span></p>\n<ul>\n<li><b><span>No login</span></b><span>: No one should have to trade their privacy for control, so AI Overview settings should be available and persistent without requiring users to be logged in. </span><span> </span></li>\n<li><b><span>No installs</span></b><span>: Bing forces you to set up an extension to turn off AI Overview. As the service provider, this is an unnecessary technical barrier to put on users.</span><span> </span></li>\n<li><b><span>Granular control</span></b><span>: Simply redirecting users to “web view”, a version of search which also removes non-AI features like a calculator or map preview, is not enough.</span><span> </span></li>\n<li><b><span>Delegable</span></b><span>: <span class=\"NormalTextRun CommentHighlightRest SCXW236178187 BCX4\">There should be an </span><span class=\"NormalTextRun ContextualSpellingAndGrammarErrorV2Themed CommentHighlightRest SCXW236178187 BCX4\">easy</span><span class=\"NormalTextRun CommentHighlightRest SCXW236178187 BCX4\"> way </span><span class=\"NormalTextRun CommentHighlightRest SCXW236178187 BCX4\">for developers to</span><span class=\"NormalTextRun CommentHighlightRest SCXW236178187 BCX4\"> automate this control</span><span class=\"NormalTextRun CommentHighlightRest SCXW236178187 BCX4\"> on behalf of users</span><span class=\"NormalTextRun CommentHighlightRest SCXW236178187 BCX4\">, like through unique URLs or other parameters.</span></span></li>\n</ul>\n<p><span>Before Google </span><a href=\"https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement\"><span>insults its own engineers</span></a><span> by arguing any of these are not feasible, we’d like to point out that user-respecting alternatives like DuckDuckGo* and Brave search already do this, and <a href=\"https://www.eff.org/pages/just-links\">our extension</a> shows that it is possible for Google </span><i><span>right now</span></i><span>. </span><span> </span></p>\n<p><span>So while Google gets its act together, and while schools reevaluate their contracts with Google entirely, EFF has their back with </span><a href=\"https://www.eff.org/pages/just-links\"><span>Just the Links</span></a><span>. Administrators for schools, libraries, and other organizations can deploy it on managed devices.</span><span> </span></p>\n<p><span>Switching to a privacy- and autonomy-respecting alternative to Google is still worthwhile, but so long as Google has a monopoly in search it might not be so easy to make the switch. That’s why there is still a great need for strong antitrust enforcement and support for </span><a href=\"https://www.eff.org/deeplinks/2020/07/legislative-path-interoperable-internet\"><span>interoperability and delegability</span></a><span> from policymakers. Google’s recent announcement is a welcome change for schools, but all users deserve more control over AI tools.</span><span> </span></p>\n<div class=\"panel-pane pane-entity-view pane-node\"><br />\n<div class=\"node__content\">\n<div class=\"field field--name-body field--type-text-with-summary field--label-hidden\">\n<div class=\"field__items\">\n<div class=\"field__item even\">\n<p><em><span>*DuckDuckGo is an EFF donor. EFF donors do not influence our agenda or our positions.</span></em></p>\n</div>\n</div>\n</div>\n<div class=\"field field--name-field-disable-stretch field--type-list-boolean field--label-hidden\">\n<div class=\"field__items\">\n<div class=\"field__item even\"></div>\n</div>\n</div>\n</div>\n<p></p></div>\n\n</div></div></div>",
+    "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+    "date": "2026-12-17T21:52:28+00:00",
+    "pub_date": "2026-12-17",
+    "fetched": "2026-12-18T16:39:37.160686+00:00",
+    "vader_compound": 0.3307,
+    "vader_label": "positive",
+    "vader_pos": 0.048,
+    "vader_neg": 0.038,
+    "vader_neu": 0.913,
+    "topics": [
+      "us_legislation",
+      "privacy"
+    ],
+    "stance": "pro-regulation"
+  },
+  {
+    "id": "5e39dcf1fb05",
+    "source": "Ars Technica Tech Policy",
+    "type": "news",
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "text": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "date": "2026-12-16T17:49:10+00:00",
+    "pub_date": "2026-12-16",
+    "fetched": "2026-12-18T16:39:41.341506+00:00",
+    "vader_compound": -0.1027,
+    "vader_label": "negative",
+    "vader_pos": 0.0,
+    "vader_neg": 0.053,
+    "vader_neu": 0.947,
+    "topics": [
+      "us_legislation"
+    ],
+    "stance": "neutral/mixed"
+  },
+  {
+    "id": "8db76e89bd68",
+    "source": "arXiv",
+    "type": "academic",
+    "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+    "text": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated risk of the model trained. However, the enforcement of such permits when developers can conceal both quantities remains underexplored. In this work, we model developers who strategically conceal compute, manipulate risk evaluations, or do both, and a regulator who sets an audit rate to disincentivise them from doing so. We derive the exact condition under which non-compliance is never profitable, along with a sufficient condition for a regulator who does not know how developers conceal compute or risk. We further show that capped fines, such as those in the EU AI Act, can limit deterrence to the point where no audit rate removes the incentive to cheat, if audits rarely recover both quantities and concealment is cheap. We also simulate the model and find that audit rates which deter each method of concealment separately can fail against a developer who conceals both quantities. These results indicate that audits for risk-weighted regulation need to be designed against joint concealment rather than individual concealment.",
+    "url": "https://arxiv.org/abs/2612.25838v1",
+    "date": "2026-12-16T03:48:52+00:00",
+    "pub_date": "2026-12-16",
+    "fetched": "2026-12-18T16:39:42.391118+00:00",
+    "vader_compound": -0.8808,
+    "vader_label": "negative",
+    "vader_pos": 0.026,
+    "vader_neg": 0.073,
+    "vader_neu": 0.901,
+    "topics": [
+      "eu_ai_act",
+      "transparency"
+    ],
+    "stance": "pro-regulation"
+  }
+]
