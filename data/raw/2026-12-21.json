@@ -1,0 +1,57 @@
+[
+  {
+    "id": "c6eb2fab1df4",
+    "source": "The Verge AI",
+    "type": "news",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "text": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "date": "2026-12-21T15:00:00+00:00",
+    "pub_date": "2026-12-21",
+    "fetched": "2026-12-21T20:06:57.869136+00:00"
+  },
+  {
+    "id": "6f44616415be",
+    "source": "TechCrunch",
+    "type": "news",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "text": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "date": "2026-12-21T18:13:37+00:00",
+    "pub_date": "2026-12-21",
+    "fetched": "2026-12-21T20:06:59.021848+00:00"
+  },
+  {
+    "id": "536853e275e9",
+    "source": "TechCrunch",
+    "type": "news",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "text": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "date": "2026-12-21T16:42:11+00:00",
+    "pub_date": "2026-12-21",
+    "fetched": "2026-12-21T20:06:59.021967+00:00"
+  },
+  {
+    "id": "80b55bc7f09f",
+    "source": "TechCrunch",
+    "type": "news",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "text": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "date": "2026-12-19T20:05:57+00:00",
+    "pub_date": "2026-12-19",
+    "fetched": "2026-12-21T20:06:59.022257+00:00"
+  },
+  {
+    "id": "6a33f5c27b7e",
+    "source": "EFF DeepLinks",
+    "type": "news",
+    "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+    "text": "<div class=\"field field--name-body field--type-text-with-summary field--label-hidden\"><div class=\"field__items\"><div class=\"field__item even\"><p><span>New York’s </span><a href=\"https://www.nysenate.gov/legislation/bills/2025/S9934/amendment/A\"><span>Stealth Crawler Protection Act</span></a><span>, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud this decision and what it means for the open web.</span><span> </span></p>\n<p><span>As EFF and 17 other civil rights organizations wrote in a </span><a href=\"https://www.eff.org/document/ny-s9934a-stealth-crawlers-request-veto\"><span>letter</span></a><span> to Governor Hochul, this bill “threatens digital privacy, compromises the foundational architecture of the internet, and will ultimately stifle the very independent journalism it seeks to protect.” The bill targets automated tools that gather publicly available information from the internet called “stealth crawlers.” Many people associate stealth crawlers with AI, but all kinds of publicly beneficial work relies on these tools. Researchers, journalists, cybersecurity professionals, and even privacy advocates like EFF all depend on anonymous crawlers for work that serves the public. So do many, many others. This bill would have put all of that important work at risk. Bills like New York’s </span><a href=\"https://www.eff.org/deeplinks/2026/07/stealth-crawlers-are-not-threat-open-web-bills-targeting-them-would-be\"><span>sweep far beyond AI</span></a><span>, and do not meaningfully address the technological or potential harms of AI-related web scraping. These policies would chill beneficial crawling by allowing publishers to veto lawful public access, giving them the power to block not just bad actors, but also security professionals, researchers, dissidents, or anyone who has not paid for a license to view public text. This needlessly undermines the free and open internet.</span><span> </span></p>\n<p><span>We thank Governor Hochul for recognizing these harms and acting to protect a free and functional internet. EFF will continue to fight for solutions that narrowly target the harms caused by AI-related crawling—without undermining free expression and the open web.</span><span> </span></p>\n\n</div></div></div>",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "date": "2026-12-21T18:54:10+00:00",
+    "pub_date": "2026-12-21",
+    "fetched": "2026-12-21T20:07:02.118219+00:00"
+  }
+]
