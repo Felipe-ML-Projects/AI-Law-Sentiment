@@ -4,30 +4,30 @@
 > Data collected from news outlets, arXiv, Reddit, and regulatory sources.
 > Updated every day via GitHub Actions.
 
-## Latest snapshot — 2026-12-26
+## Latest snapshot — 2026-12-27
 
 | Metric | Value |
 |--------|-------|
-| Total items analyzed | 1,657 |
-| Days with data       | 197 |
-| Historical avg. VADER score | +0.1990 |
-| Latest daily report  | [View report](reports/2026-12-26_report.md) |
+| Total items analyzed | 1,661 |
+| Days with data       | 198 |
+| Historical avg. VADER score | +0.2011 |
+| Latest daily report  | [View report](reports/2026-12-27_report.md) |
 
 ## Trends Over Time
 
 | Window | Items | Avg. sentiment |
 |--------|-------|----------------|
-| Last 7 days  | 50  | +0.257  |
-| Last 30 days | 173 | +0.197 |
-| All-time     | 1263 | +0.112 |
+| Last 7 days  | 50  | +0.377  |
+| Last 30 days | 177 | +0.217 |
+| All-time     | 1267 | +0.115 |
 
-**Most-discussed regulatory topics (last 30 days):** **Privacy** (44), **Us Legislation** (38), **Transparency** (21), **National Security** (17), **Copyright Ip** (14)
+**Most-discussed regulatory topics (last 30 days):** **Privacy** (48), **Us Legislation** (39), **Transparency** (22), **National Security** (19), **Copyright Ip** (13)
 
-**Stance distribution (last 30 days):** Pro **26%** · Neutral **74%** · Anti **0%**
+**Stance distribution (last 30 days):** Pro **28%** · Neutral **72%** · Anti **0%**
 
-![Sentiment Timeline](reports/plots/2026-12-26_timeline.png)
-![Topics Over Time](reports/plots/2026-12-26_topics_over_time.png)
-![Stance Over Time](reports/plots/2026-12-26_stance_over_time.png)
+![Sentiment Timeline](reports/plots/2026-12-27_timeline.png)
+![Topics Over Time](reports/plots/2026-12-27_topics_over_time.png)
+![Stance Over Time](reports/plots/2026-12-27_stance_over_time.png)
 
 ## Why this project?
 
@@ -88,4 +88,4 @@ Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 Code: [MIT](LICENSE)
 
 ---
-_Updated automatically on 2026-12-26 16:48 UTC by GitHub Actions._
+_Updated automatically on 2026-12-27 17:19 UTC by GitHub Actions._
