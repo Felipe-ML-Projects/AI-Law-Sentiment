@@ -4,30 +4,30 @@
 > Data collected from news outlets, arXiv, Reddit, and regulatory sources.
 > Updated every day via GitHub Actions.
 
-## Latest snapshot — 2026-12-27
+## Latest snapshot — 2026-12-28
 
 | Metric | Value |
 |--------|-------|
-| Total items analyzed | 1,661 |
-| Days with data       | 198 |
-| Historical avg. VADER score | +0.2011 |
-| Latest daily report  | [View report](reports/2026-12-27_report.md) |
+| Total items analyzed | 1,671 |
+| Days with data       | 199 |
+| Historical avg. VADER score | +0.2038 |
+| Latest daily report  | [View report](reports/2026-12-28_report.md) |
 
 ## Trends Over Time
 
 | Window | Items | Avg. sentiment |
 |--------|-------|----------------|
-| Last 7 days  | 50  | +0.377  |
-| Last 30 days | 177 | +0.217 |
-| All-time     | 1267 | +0.115 |
+| Last 7 days  | 58  | +0.420  |
+| Last 30 days | 187 | +0.240 |
+| All-time     | 1277 | +0.119 |
 
-**Most-discussed regulatory topics (last 30 days):** **Privacy** (48), **Us Legislation** (39), **Transparency** (22), **National Security** (19), **Copyright Ip** (13)
+**Most-discussed regulatory topics (last 30 days):** **Privacy** (51), **Us Legislation** (42), **Transparency** (25), **National Security** (22), **Copyright Ip** (15)
 
 **Stance distribution (last 30 days):** Pro **28%** · Neutral **72%** · Anti **0%**
 
-![Sentiment Timeline](reports/plots/2026-12-27_timeline.png)
-![Topics Over Time](reports/plots/2026-12-27_topics_over_time.png)
-![Stance Over Time](reports/plots/2026-12-27_stance_over_time.png)
+![Sentiment Timeline](reports/plots/2026-12-28_timeline.png)
+![Topics Over Time](reports/plots/2026-12-28_topics_over_time.png)
+![Stance Over Time](reports/plots/2026-12-28_stance_over_time.png)
 
 ## Why this project?
 
@@ -88,4 +88,4 @@ Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 Code: [MIT](LICENSE)
 
 ---
-_Updated automatically on 2026-12-27 17:19 UTC by GitHub Actions._
+_Updated automatically on 2026-12-28 21:25 UTC by GitHub Actions._
