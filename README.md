@@ -4,30 +4,30 @@
 > Data collected from news outlets, arXiv, Reddit, and regulatory sources.
 > Updated every day via GitHub Actions.
 
-## Latest snapshot — 2026-12-30
+## Latest snapshot — 2026-12-31
 
 | Metric | Value |
 |--------|-------|
-| Total items analyzed | 1,694 |
+| Total items analyzed | 1,701 |
 | Days with data       | 201 |
-| Historical avg. VADER score | +0.2078 |
-| Latest daily report  | [View report](reports/2026-12-30_report.md) |
+| Historical avg. VADER score | +0.2075 |
+| Latest daily report  | [View report](reports/2026-12-31_report.md) |
 
 ## Trends Over Time
 
 | Window | Items | Avg. sentiment |
 |--------|-------|----------------|
-| Last 7 days  | 60  | +0.509  |
-| Last 30 days | 210 | +0.269 |
-| All-time     | 1300 | +0.126 |
+| Last 7 days  | 55  | +0.472  |
+| Last 30 days | 208 | +0.284 |
+| All-time     | 1307 | +0.126 |
 
-**Most-discussed regulatory topics (last 30 days):** **Privacy** (63), **Us Legislation** (49), **Transparency** (37), **National Security** (29), **Copyright Ip** (20)
+**Most-discussed regulatory topics (last 30 days):** **Privacy** (66), **Us Legislation** (50), **Transparency** (38), **National Security** (27), **Copyright Ip** (20)
 
-**Stance distribution (last 30 days):** Pro **32%** · Neutral **68%** · Anti **0%**
+**Stance distribution (last 30 days):** Pro **33%** · Neutral **67%** · Anti **0%**
 
-![Sentiment Timeline](reports/plots/2026-12-30_timeline.png)
-![Topics Over Time](reports/plots/2026-12-30_topics_over_time.png)
-![Stance Over Time](reports/plots/2026-12-30_stance_over_time.png)
+![Sentiment Timeline](reports/plots/2026-12-31_timeline.png)
+![Topics Over Time](reports/plots/2026-12-31_topics_over_time.png)
+![Stance Over Time](reports/plots/2026-12-31_stance_over_time.png)
 
 ## Why this project?
 
@@ -88,4 +88,4 @@ Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 Code: [MIT](LICENSE)
 
 ---
-_Updated automatically on 2026-12-30 23:14 UTC by GitHub Actions._
+_Updated automatically on 2026-12-31 18:28 UTC by GitHub Actions._
