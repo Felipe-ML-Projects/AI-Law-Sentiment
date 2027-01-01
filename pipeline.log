@@ -13890,3 +13890,60 @@ KeyError: 'vader_label'
 2026-12-31 18:28:29,894 [INFO]   Avg compound   : +0.3696
 2026-12-31 18:28:29,894 [INFO]   Report saved   : reports/2026-12-31_report.md
 2026-12-31 18:28:29,894 [INFO] ============================================================
+2027-01-01 18:46:40,011 [INFO] ============================================================
+2027-01-01 18:46:40,011 [INFO] AI in Law Sentiment Pipeline — starting
+2027-01-01 18:46:40,011 [INFO] ============================================================
+2027-01-01 18:46:40,374 [INFO] === Starting daily collection for 2027-01-01 (LOOKBACK_DAYS=2) ===
+2027-01-01 18:46:40,374 [INFO] RSS: Ars Technica Policy
+2027-01-01 18:46:41,060 [INFO] RSS: The Verge AI
+2027-01-01 18:46:41,667 [INFO] RSS: MIT Tech Review
+2027-01-01 18:46:41,842 [WARNING]   feed parse issue: <unknown>:262:245: not well-formed (invalid token)
+2027-01-01 18:46:42,342 [INFO] RSS: TechCrunch
+2027-01-01 18:46:42,911 [INFO] RSS: Wired AI
+2027-01-01 18:46:45,322 [WARNING]   feed parse issue: <unknown>:2:0: not well-formed (invalid token)
+2027-01-01 18:46:45,822 [INFO] RSS: LawFare
+2027-01-01 18:46:45,938 [WARNING]   feed parse issue: <unknown>:2:1326: not well-formed (invalid token)
+2027-01-01 18:46:46,439 [INFO] RSS: Future of Life
+2027-01-01 18:46:47,476 [INFO] RSS: EFF DeepLinks
+2027-01-01 18:46:48,330 [INFO] RSS: Brookings TechTank
+2027-01-01 18:46:49,370 [WARNING]   feed parse issue: <unknown>:21:157: not well-formed (invalid token)
+2027-01-01 18:46:49,870 [INFO] RSS: Stanford HAI
+2027-01-01 18:46:50,007 [WARNING]   feed parse issue: <unknown>:2:4636: not well-formed (invalid token)
+2027-01-01 18:46:50,508 [INFO] RSS: AlgorithmWatch
+2027-01-01 18:46:52,036 [INFO] RSS: Ars Technica Tech Policy
+2027-01-01 18:46:52,640 [INFO] RSS: kept 3 | skipped 131 (too old) | 0 (no date) | 26 (off-topic)
+2027-01-01 18:46:52,641 [INFO] arXiv: querying 'AI regulation'
+2027-01-01 18:46:54,159 [INFO] arXiv: querying 'artificial intelligence law'
+2027-01-01 18:46:55,451 [INFO] arXiv: querying 'AI governance'
+2027-01-01 18:46:57,359 [INFO] arXiv: querying 'algorithmic accountability'
+2027-01-01 18:46:58,856 [INFO] arXiv: querying 'large language model policy'
+2027-01-01 18:47:00,249 [INFO] arXiv: kept 1 | 93 (too old) | 0 (off-topic)
+2027-01-01 18:47:00,249 [INFO] Reddit credentials not set — skipping Reddit cleanly.
+2027-01-01 18:47:00,249 [INFO] Regulations.gov: querying 'artificial intelligence' (from 2026-12-30)
+2027-01-01 18:47:00,727 [WARNING] Regulations.gov auth failed (403). Set REGULATIONS_API_KEY env var. Skipping.
+2027-01-01 18:47:00,728 [INFO] Total unique items collected: 4
+2027-01-01 18:47:00,728 [INFO] Saved raw data → data/raw/2027-01-01.json
+2027-01-01 18:47:03,168 [INFO] Analyzing 4 items...
+2027-01-01 18:47:03,174 [INFO] Analysis complete.
+2027-01-01 18:47:03,177 [INFO] Saved analyzed data → data/processed/2027-01-01_analyzed.json
+2027-01-01 18:47:03,177 [INFO] Saved analyzed data → data/processed/2027-01-01_analyzed.csv
+2027-01-01 18:47:03,450 [INFO] Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+2027-01-01 18:47:03,588 [INFO] generated new fontManager
+2027-01-01 18:47:04,470 [INFO] Saved → reports/plots/2027-01-01_sentiment_dist.png
+2027-01-01 18:47:04,583 [INFO] Saved → reports/plots/2027-01-01_topic_breakdown.png
+2027-01-01 18:47:04,640 [INFO] Saved → reports/plots/2027-01-01_stance.png
+2027-01-01 18:47:05,212 [INFO] Saved → reports/plots/2027-01-01_wordcloud.png
+2027-01-01 18:47:05,382 [INFO] Saved → reports/plots/2027-01-01_timeline.png
+2027-01-01 18:47:05,562 [INFO] Saved → reports/plots/2027-01-01_topics_over_time.png
+2027-01-01 18:47:05,703 [INFO] Saved → reports/plots/2027-01-01_stance_over_time.png
+2027-01-01 18:47:05,707 [INFO] Report saved → reports/2027-01-01_report.md
+2027-01-01 18:47:05,714 [INFO] README updated → README.md
+2027-01-01 18:47:05,715 [INFO] ============================================================
+2027-01-01 18:47:05,715 [INFO] Pipeline complete.
+2027-01-01 18:47:05,715 [INFO]   Items analyzed : 4
+2027-01-01 18:47:05,715 [INFO]   Positive       : 4
+2027-01-01 18:47:05,715 [INFO]   Neutral        : 0
+2027-01-01 18:47:05,715 [INFO]   Negative       : 0
+2027-01-01 18:47:05,715 [INFO]   Avg compound   : +0.5883
+2027-01-01 18:47:05,715 [INFO]   Report saved   : reports/2027-01-01_report.md
+2027-01-01 18:47:05,715 [INFO] ============================================================
